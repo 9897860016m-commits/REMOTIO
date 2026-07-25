@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Al-Hamd Handicrafts — Factory-Direct Craftsmanship from Moradabad</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.13.5/dist/cdn.min.js"></script>
+
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          emerald: {
+            950: '#051d12',
+            900: '#0b311e',
+            800: '#123d27',
+            700: '#1a4d31',
+          },
+          brass: {
+            DEFAULT: '#d4af37',
+            light: '#f1d987',
+            dark: '#a8811f',
+          },
+          ivory: '#f6f1e4',
+          sage: '#aec3ad',
+        },
+        fontFamily: {
+          display: ['"Playfair Display"', 'serif'],
+          body: ['"Jost"', 'sans-serif'],
+        },
+      }
+    }
+  }
+</script>
+
+<style>
+  html { scroll-behavior: smooth; }
+  body { background-color: #051d12; }
+
+  .eyebrow {
+    font-family: 'Jost', sans-serif;
+    letter-spacing: 0.35em;
+    font-size: 0.68rem;
+    font-weight: 500;
+  }
+
+  /* Brass jali lattice texture — Moradabad's signature pierced-brass motif, used as an ambient watermark */
+  .jali-bg {
+    background-image: radial-gradient(circle at 12px 12px, rgba(212,175,55,0.14) 1.6px, transparent 1.8px),
+                       radial-gradient(circle at 36px 36px, rgba(212,175,55,0.10) 1.6px, transparent 1.8px);
+    background-size: 48px 48px;
+  }
+
+  .gold-hairline {
+    background: linear-gradient(90deg, transparent, #d4af37 20%, #f1d987 50%, #d4af37 80%, transparent);
+    height: 1px;
+  }
+
+  .gold-frame {
+    position: relative;
+    border: 1px solid rgba(212,175,55,0.55);
+    padding: 10px;
+  }
+  .gold-frame::before, .gold-frame::after,
+  .gold-frame .corner-tl, .gold-frame .corner-br { content: ''; }
+  .corner {
+    position: absolute;
+    width: 22px; height: 22px;
+    border-color: #d4af37;
+  }
+  .corner-tl { top: -1px; left: -1px; border-top: 2px solid; border-left: 2px solid; }
+  .corner-tr { top: -1px; right: -1px; border-top: 2px solid; border-right: 2px solid; }
+  .corner-bl { bottom: -1px; left: -1px; border-bottom: 2px solid; border-left: 2px solid; }
+  .corner-br { bottom: -1px; right: -1px; border-bottom: 2px solid; border-right: 2px solid; }
+
+  .seal-spin { animation: spin 22s linear infinite; }
+  @keyframes spin { from { transform: rotate(0deg);} to { transform: rotate(360deg);} }
+
+  .ticker-track { animation: ticker 28s linear infinite; }
+  @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { background: #051d12; }
+  ::-webkit-scrollbar-thumb { background: #a8811f; border-radius: 6px; }
+
+  [x-cloak] { display: none !important; }
+
+  .fade-slide-enter { transition: opacity 1.4s ease, transform 1.4s ease; }
+
+  input[type="range"].brass-range {
+    -webkit-appearance: none;
+    height: 3px;
+    background: linear-gradient(90deg, #d4af37, #f1d987);
+    border-radius: 4px;
+  }
+  input[type="range"].brass-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 18px; height: 18px;
+    border-radius: 50%;
+    background: #f6f1e4;
+    border: 3px solid #d4af37;
+    cursor: pointer;
+    margin-top: -7px;
+  }
+  input[type="range"].brass-range::-moz-range-thumb {
+    width: 16px; height: 16px;
+    border-radius: 50%;
+    background: #f6f1e4;
+    border: 3px solid #d4af37;
+    cursor: pointer;
+  }
+
+  .focus-gold:focus-visible {
+    outline: 2px solid #d4af37;
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .seal-spin, .ticker-track { animation: none !important; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+
+<body class="font-body bg-emerald-900 text-ivory antialiased" x-data="{ mobileNav: false }">
+
+<!-- ============================================================ -->
+<!-- FIXED NAVIGATION -->
+<!-- ============================================================ -->
+<header class="fixed top-0 inset-x-0 z-50 bg-emerald-950/90 backdrop-blur-md border-b border-brass/20">
+  <div class="max-w-7xl mx-auto px-6 md:px-10 flex items-center justify-between h-20">
+    <a href="#cover" class="flex items-center gap-3">
+      <img src="⁠https://i.ibb.co/L8N4xTL/image.png" alt="Al-Hamd Handicrafts logo" class="h-10 w-auto">
+      <span class="hidden sm:block font-display text-lg tracking-wide text-ivory">Al-Hamd <span class="text-brass">Handicrafts</span></span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-8 eyebrow uppercase text-sage">
+      <a href="#profile" class="hover:text-brass transition-colors focus-gold">Heritage</a>
+      <a href="#leadership" class="hover:text-brass transition-colors focus-gold">Leadership</a>
+      <a href="#why-us" class="hover:text-brass transition-colors focus-gold">Why Us</a>
+      <a href="#manufacturing" class="hover:text-brass transition-colors focus-gold">Manufacturing</a>
+      <a href="#catalog" class="hover:text-brass transition-colors focus-gold">Catalog</a>
+      <a href="#contact" class="px-5 py-2 border border-brass text-brass rounded-full hover:bg-brass hover:text-emerald-950 transition-colors focus-gold">Enquire</a>
+    </nav>
+    <button @click="mobileNav = !mobileNav" class="lg:hidden text-brass focus-gold" aria-label="Toggle navigation">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5" />
+      </svg>
+    </button>
+  </div>
+  <div x-cloak x-show="mobileNav" x-transition class="lg:hidden bg-emerald-950 border-t border-brass/20 px-6 py-6 flex flex-col gap-5 eyebrow uppercase text-sage">
+    <a href="#profile" @click="mobileNav=false" class="hover:text-brass">Heritage</a>
+    <a href="#leadership" @click="mobileNav=false" class="hover:text-brass">Leadership</a>
+    <a href="#why-us" @click="mobileNav=false" class="hover:text-brass">Why Us</a>
+    <a href="#manufacturing" @click="mobileNav=false" class="hover:text-brass">Manufacturing</a>
+    <a href="#catalog" @click="mobileNav=false" class="hover:text-brass">Catalog</a>
+    <a href="#contact" @click="mobileNav=false" class="text-brass">Enquire</a>
+  </div>
+</header>
+
+<!-- ============================================================ -->
+<!-- PAGE 1 — COVER / HERO -->
+<!-- ============================================================ -->
+<section id="cover" class="relative min-h-screen flex items-center overflow-hidden"
+  x-data="{
+    slides: [
+         'https://i.ibb.co/mVDP9yRf/image.png',
+            'https://i.ibb.co/SwKdcrry/image.png',
+            'https://i.ibb.co/kTHSCHw/image.png',
+            'https://i.ibb.co/V03L0MxT/image.png',
+            'https://i.ibb.co/60FyZ7hm/image.png',
+            'https://i.ibb.co/23MBWkB7/image.png',
+            'https://i.ibb.co/4R0b3SMd/image.png',
+            'https://i.ibb.co/RkhyMFGS/image.png'
+    ],
+    active: 0,
+    init() { setInterval(() => { this.active = (this.active + 1) % this.slides.length }, 4200) }
+  }">
+
+  <!-- Slider layer -->
+  <div class="absolute inset-0">
+    <template x-for="(slide, i) in slides" :key="i">
+      <div class="absolute inset-0 transition-opacity duration-[1800ms] ease-in-out"
+           :class="active === i ? 'opacity-100' : 'opacity-0'">
+        <img :src="slide" alt="Al-Hamd Handicrafts product" class="w-full h-full object-cover">
+      </div>
+    </template>
+    <div class="absolute inset-0 bg-gradient-to-b from-emerald-950/90 via-emerald-950/75 to-emerald-950"></div>
+    <div class="absolute inset-0 jali-bg opacity-40"></div>
+  </div>
+
+  <!-- Content -->
+  <div class="relative z-10 max-w-7xl mx-auto px-6 md:px-10 pt-28 pb-16 w-full">
+    <div class="max-w-3xl">
+      <div class="flex items-center gap-4 mb-8">
+        <div class="gold-hairline w-16"></div>
+        <span class="eyebrow uppercase text-brass">Moradabad, India — Est. Heritage in Brass</span>
+      </div>
+
+      <img src="https://i.ibb.co/67rV9tL7/image.png" alt="Al-Hamd Handicrafts" class="h-16 md:h-20 w-auto mb-8">
+
+      <h1 class="font-display text-4xl sm:text-5xl md:text-6xl leading-[1.08] text-ivory">
+        Factory-Direct Master Craftsmanship for <span class="italic text-brass">Global Hospitality</span> &amp; Lavish Scale Events.
+      </h1>
+
+      <p class="mt-6 text-sage text-lg max-w-xl font-light">
+        From the brass capital of the world to five-star banquets and boutique caterers worldwide — buffet ware, risers and serveware, forged and finished under one factory roof.
+      </p>
+
+      <div class="mt-10 flex flex-wrap items-center gap-5">
+        <a href="#catalog" class="px-8 py-4 bg-brass text-emerald-950 font-body font-semibold rounded-full hover:bg-brass-light transition-colors focus-gold">
+          Explore the Catalog
+        </a>
+        <a href="#contact" class="px-8 py-4 border border-ivory/30 text-ivory rounded-full hover:border-brass hover:text-brass transition-colors focus-gold">
+          Request Wholesale Quote
+        </a>
+      </div>
+    </div>
+
+    <!-- Slide indicators -->
+    <div class="mt-16 flex gap-2">
+      <template x-for="(slide, i) in slides" :key="'dot'+i">
+        <button @click="active = i" class="h-1.5 rounded-full transition-all duration-500 focus-gold"
+                :class="active === i ? 'w-8 bg-brass' : 'w-3 bg-ivory/25'"
+                :aria-label="'Go to slide ' + (i+1)"></button>
+      </template>
+    </div>
+  </div>
+
+  <!-- Scroll cue -->
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 text-sage">
+    <span class="eyebrow uppercase">Scroll</span>
+    <div class="w-px h-10 bg-gradient-to-b from-brass to-transparent"></div>
+  </div>
+</section>
+
+<!-- Scrolling ticker strip -->
+<div class="bg-brass text-emerald-950 overflow-hidden py-3 border-y border-emerald-950/20">
+  <div class="flex whitespace-nowrap ticker-track">
+    <div class="flex items-center gap-6 pr-6 font-body font-semibold text-sm uppercase tracking-widest">
+      <span>Factory-Direct Pricing</span><span>•</span>
+      <span>OEM &amp; Private Label Welcome</span><span>•</span>
+      <span>Handcrafted in Moradabad Since Generations</span><span>•</span>
+      <span>PVD Finishing In-House</span><span>•</span>
+      <span>Bulk &amp; Container Loads</span><span>•</span>
+    </div>
+    <div class="flex items-center gap-6 pr-6 font-body font-semibold text-sm uppercase tracking-widest" aria-hidden="true">
+      <span>Factory-Direct Pricing</span><span>•</span>
+      <span>OEM &amp; Private Label Welcome</span><span>•</span>
+      <span>Handcrafted in Moradabad Since Generations</span><span>•</span>
+      <span>PVD Finishing In-House</span><span>•</span>
+      <span>Bulk &amp; Container Loads</span><span>•</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- PAGE 2 — COMPANY PROFILE + HERITAGE VIDEO -->
+<!-- ============================================================ -->
+<section id="profile" class="relative py-28 jali-bg">
+  <div class="max-w-7xl mx-auto px-6 md:px-10 grid lg:grid-cols-2 gap-16 items-center">
+
+    <!-- Text -->
+    <div>
+      <div class="flex items-center gap-4 mb-6">
+        <div class="gold-hairline w-12"></div>
+        <span class="eyebrow uppercase text-brass">Our Story</span>
+      </div>
+      <h2 class="font-display text-4xl md:text-5xl leading-tight mb-6">
+        A New Name, <span class="italic text-brass">Generations</span> of Craft.
+      </h2>
+      <p class="text-sage font-light leading-relaxed mb-5">
+        Al-Hamd Handicrafts was formally launched in 2024 — yet what we brought to market was never new. It is the culmination of over 20 years of hands-on expertise in metal craftsmanship, drawn directly from Moradabad, the city the world has long called its brass capital.
+      </p>
+      <p class="text-sage font-light leading-relaxed mb-5">
+        Our founding team grew up among the furnaces and hammering workshops of this city, learning the discipline of casting, spinning, engraving and finishing long before Al-Hamd existed as a name. What we've built is a modern factory that channels that inherited skill into buffet ware, risers and serveware built for the pace of contemporary hospitality.
+      </p>
+      <p class="text-sage font-light leading-relaxed">
+        Every piece that leaves our factory floor still carries the mark of that heritage — shaped by hand, finished with precision, and priced as only a direct manufacturer can offer.
+      </p>
+
+      <div class="mt-10 grid grid-cols-3 gap-6 border-t border-brass/20 pt-8">
+        <div>
+          <p class="font-display text-3xl text-brass">2024</p>
+          <p class="eyebrow uppercase text-sage mt-1">Company Founded</p>
+        </div>
+        <div>
+          <p class="font-display text-3xl text-brass">20+</p>
+          <p class="eyebrow uppercase text-sage mt-1">Years Team Expertise</p>
+        </div>
+        <div>
+          <p class="font-display text-3xl text-brass">100%</p>
+          <p class="eyebrow uppercase text-sage mt-1">Factory Direct</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Video block -->
+    <div class="relative">
+      <div class="gold-frame">
+        <span class="corner corner-tl"></span><span class="corner corner-tr"></span>
+        <span class="corner corner-bl"></span><span class="corner corner-br"></span>
+        <video
+          class="w-full aspect-[4/5] object-cover"
+          src="http://googleusercontent.com/generated_video_content/14610090786133842462"
+          autoplay loop muted playsinline
+          poster="https://i.ibb.co/WcM5Z20/image.png>
+        </video>
+      </div>
+      <div class="absolute -bottom-6 -left-6 bg-emerald-950 border border-brass/40 px-6 py-4 hidden sm:block">
+        <p class="eyebrow uppercase text-brass">Cinematic Heritage</p>
+        <p class="font-display italic text-ivory">Moradabad, in motion</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Artisan portrait strip -->
+  <div class="max-w-7xl mx-auto px-6 md:px-10 mt-24 grid md:grid-cols-5 gap-10 items-center">
+    <div class="md:col-span-2 gold-frame">
+      <span class="corner corner-tl"></span><span class="corner corner-tr"></span>
+      <span class="corner corner-bl"></span><span class="corner corner-br"></span>
+      <img src="https://i.ibb.co/Gv6c5tcb/image.png" alt="Moradabad artisan at work" class="w-full h-full object-cover aspect-[4/5]">
+    </div>
+    <div class="md:col-span-3">
+      <h3 class="font-display text-3xl italic text-brass mb-4">The Hands Behind the Brass</h3>
+      <p class="text-sage font-light leading-relaxed">
+        Behind every riser, tray and dispenser is an artisan who has spent decades mastering the spin of a lathe or the strike of a hammer. Al-Hamd exists to give that craftsmanship a direct route to the world's hotels, banquet halls and caterers — without the layers a trading house would add.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- PAGE 3 — LEADERSHIP TEAM -->
+<!-- ============================================================ -->
+<section id="leadership" class="relative py-28 bg-emerald-950">
+  <div class="max-w-7xl mx-auto px-6 md:px-10">
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <div class="flex items-center justify-center gap-4 mb-6">
+        <div class="gold-hairline w-12"></div>
+        <span class="eyebrow uppercase text-brass">Leadership</span>
+        <div class="gold-hairline w-12"></div>
+      </div>
+      <h2 class="font-display text-4xl md:text-5xl">The People Behind Al-Hamd</h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8" x-data="{ hovered: null }">
+
+      <!-- Leader 1 -->
+      <div class="group relative border border-brass/25 bg-emerald-900/60 p-10 text-center hover:border-brass transition-colors duration-500"
+           @mouseenter="hovered=1" @mouseleave="hovered=null">
+        <div class="mx-auto w-24 h-24 rounded-full border-2 border-brass flex items-center justify-center mb-6 transition-transform duration-500"
+             :class="hovered===1 ? 'scale-110' : ''">
+          <span class="font-display text-2xl text-brass">NP</span>
+        </div>
+        <h3 class="font-display text-2xl text-ivory">Nikhat Parveen</h3>
+        <p class="eyebrow uppercase text-brass mt-2">Founder &amp; Managing Director</p>
+        <div class="gold-hairline w-10 mx-auto my-5"></div>
+        <p class="text-sage font-light text-sm leading-relaxed">
+          Set the vision for Al-Hamd — turning Moradabad's inherited craftsmanship into a factory built for global hospitality supply.
+        </p>
+      </div>
+
+      <!-- Leader 2 -->
+      <div class="group relative border border-brass/25 bg-emerald-900/60 p-10 text-center hover:border-brass transition-colors duration-500"
+           @mouseenter="hovered=2" @mouseleave="hovered=null">
+        <div class="mx-auto w-24 h-24 rounded-full border-2 border-brass flex items-center justify-center mb-6 transition-transform duration-500"
+             :class="hovered===2 ? 'scale-110' : ''">
+          <span class="font-display text-2xl text-brass">AM</span>
+        </div>
+        <h3 class="font-display text-2xl text-ivory">Abdul Mannan</h3>
+        <p class="eyebrow uppercase text-brass mt-2">Sales Manager</p>
+        <div class="gold-hairline w-10 mx-auto my-5"></div>
+        <p class="text-sage font-light text-sm leading-relaxed">
+          Leads global buyer relationships, guiding hotel groups, caterers and distributors through OEM and bulk ordering.
+        </p>
+      </div>
+
+      <!-- Leader 3 -->
+      <div class="group relative border border-brass/25 bg-emerald-900/60 p-10 text-center hover:border-brass transition-colors duration-500"
+           @mouseenter="hovered=3" @mouseleave="hovered=null">
+        <div class="mx-auto w-24 h-24 rounded-full border-2 border-brass flex items-center justify-center mb-6 transition-transform duration-500"
+             :class="hovered===3 ? 'scale-110' : ''">
+          <span class="font-display text-2xl text-brass">QA</span>
+        </div>
+        <h3 class="font-display text-2xl text-ivory">Qaab Amir</h3>
+        <p class="eyebrow uppercase text-brass mt-2">Operations Manager</p>
+        <div class="gold-hairline w-10 mx-auto my-5"></div>
+        <p class="text-sage font-light text-sm leading-relaxed">
+          Runs factory floor operations — production scheduling, quality checks and on-time container dispatch.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- PAGE 4 — WHY CHOOSE US -->
+<!-- ============================================================ -->
+<section id="why-us" class="relative py-28 jali-bg">
+  <div class="max-w-7xl mx-auto px-6 md:px-10">
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <div class="flex items-center justify-center gap-4 mb-6">
+        <div class="gold-hairline w-12"></div>
+        <span class="eyebrow uppercase text-brass">Why Choose Us</span>
+        <div class="gold-hairline w-12"></div>
+      </div>
+      <h2 class="font-display text-4xl md:text-5xl">Built for Buyers Who Order at Scale</h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6"
+         x-data="{
+            features: [
+              { title: 'OEM &amp; Private Label', body: 'Your brand, stamped and boxed at the factory. We produce under your logo, packaging and specification with no minimum trading-house markup in between.' },
+              { title: 'Bulk Manufacturing', body: 'Container-scale capacity built for hotel chains, banquet suppliers and distributors — consistent quality across production runs of thousands of units.' },
+              { title: 'Quality Materials', body: 'Stainless steel, brass and food-grade alloys sourced and inspected in-house, matched with PVD and hand-polished finishes that hold up under daily service.' }
+            ],
+            active: 0
+         }">
+      <template x-for="(f, i) in features" :key="i">
+        <button @click="active = i" @mouseenter="active = i"
+                class="text-left p-8 border transition-all duration-500 focus-gold"
+                :class="active === i ? 'border-brass bg-emerald-800/70' : 'border-brass/20 bg-emerald-900/40 hover:border-brass/50'">
+          <div class="flex items-center justify-between mb-6">
+            <span class="eyebrow text-brass" x-text="String(i+1).padStart(2,'0')"></span>
+            <div class="w-8 h-8 rounded-full border transition-colors duration-500"
+                 :class="active === i ? 'border-brass bg-brass' : 'border-brass/40'"></div>
+          </div>
+          <h3 class="font-display text-2xl mb-4" x-text="f.title"></h3>
+          <p class="text-sage font-light text-sm leading-relaxed" x-text="f.body"></p>
+        </button>
+      </template>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- PAGE 5 — MANUFACTURING CAPABILITIES -->
+<!-- ============================================================ -->
+<section id="manufacturing" class="relative py-28 bg-emerald-950 overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6 md:px-10 grid lg:grid-cols-2 gap-16 items-center">
+
+    <div class="order-2 lg:order-1 grid grid-cols-2 gap-5">
+      <div class="gold-frame">
+        <span class="corner corner-tl"></span><span class="corner corner-tr"></span>
+        <span class="corner corner-bl"></span><span class="corner corner-br"></span>
+        <img src="https://i.ibb.co/3fs7h64/image.png" alt="Chafing dish manufacturing" class="w-full aspect-square object-cover">
+      </div>
+      <div class="gold-frame mt-10">
+        <span class="corner corner-tl"></span><span class="corner corner-tr"></span>
+        <span class="corner corner-bl"></span><span class="corner corner-br"></span>
+        <img src="https://i.ibb.co/23MBWkB7/image.png" alt="PVD finished tray" class="w-full aspect-square object-cover">
+      </div>
+    </div>
+
+    <div class="order-1 lg:order-2">
+      <div class="flex items-center gap-4 mb-6">
+        <div class="gold-hairline w-12"></div>
+        <span class="eyebrow uppercase text-brass">Manufacturing Capability</span>
+      </div>
+      <h2 class="font-display text-4xl md:text-5xl leading-tight mb-6">
+        One Factory Floor, <span class="italic text-brass">Every Finish.</span>
+      </h2>
+      <p class="text-sage font-light leading-relaxed mb-8">
+        Our production floor combines heavy spinning and pressing equipment with a dedicated finishing line, so an order can move from raw sheet metal to a mirror-polished, boxed product without ever leaving our building.
+      </p>
+
+      <div class="space-y-6">
+        <div class="flex gap-5">
+          <div class="flex-shrink-0 w-11 h-11 rounded-full border border-brass flex items-center justify-center">
+            <svg class="w-5 h-5 text-brass" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+          </div>
+          <div>
+            <h4 class="font-display text-xl mb-1">High-Volume Press &amp; Spinning Lines</h4>
+            <p class="text-sage font-light text-sm leading-relaxed">Heavy-gauge stainless steel and brass shaped to consistent tolerances across thousands of units per production cycle.</p>
+          </div>
+        </div>
+        <div class="flex gap-5">
+          <div class="flex-shrink-0 w-11 h-11 rounded-full border border-brass flex items-center justify-center">
+            <svg class="w-5 h-5 text-brass" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+          </div>
+          <div>
+            <h4 class="font-display text-xl mb-1">In-House PVD Finishing</h4>
+            <p class="text-sage font-light text-sm leading-relaxed">Physical Vapour Deposition coating applied on-site for a durable, scratch-resistant gold and rose-gold finish that outlasts standard electroplating.</p>
+          </div>
+        </div>
+        <div class="flex gap-5">
+          <div class="flex-shrink-0 w-11 h-11 rounded-full border border-brass flex items-center justify-center">
+            <svg class="w-5 h-5 text-brass" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+          </div>
+          <div>
+            <h4 class="font-display text-xl mb-1">Hand-Finishing &amp; Quality Control</h4>
+            <p class="text-sage font-light text-sm leading-relaxed">Every batch passes through manual polishing and inspection before packing — the final layer machines alone cannot deliver.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- PAGES 6–17 — PRODUCT CATALOG -->
+<!-- ============================================================ -->
+<section id="catalog" class="relative py-28 jali-bg"
+  x-data="{
+    tab: 'buffet',
+    tabs: [
+      { id: 'buffet', label: 'Buffet &amp; Chafing Systems' },
+      { id: 'risers', label: 'Riser Display Sets' },
+      { id: 'serveware', label: 'Trays &amp; Bowls' },
+    ]
+  }">
+  <div class="max-w-7xl mx-auto px-6 md:px-10">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <div class="flex items-center justify-center gap-4 mb-6">
+        <div class="gold-hairline w-12"></div>
+        <span class="eyebrow uppercase text-brass">The Catalog</span>
+        <div class="gold-hairline w-12"></div>
+      </div>
+      <h2 class="font-display text-4xl md:text-5xl mb-4">Serveware, Built for Service</h2>
+      <p class="text-sage font-light">Every item ships factory-direct with tiered wholesale pricing. Drag the quantity slider on any product to see your landed unit cost.</p>
+    </div>
+
+    <!-- Category tabs -->
+    <div class="flex flex-wrap justify-center gap-3 mb-16">
+      <template x-for="t in tabs" :key="t.id">
+        <button @click="tab = t.id"
+                class="px-6 py-3 eyebrow uppercase border rounded-full transition-colors duration-300 focus-gold"
+                :class="tab === t.id ? 'bg-brass text-emerald-950 border-brass' : 'border-brass/30 text-sage hover:border-brass hover:text-brass'"
+                x-html="t.label"></button>
+      </template>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- CATEGORY: BUFFET & CHAFING SYSTEMS -->
+    <!-- ============================================================ -->
+    <div x-show="tab === 'buffet'" x-transition x-cloak class="grid md:grid-cols-2 gap-10">
+
+      <!-- ==== PRODUCT CARD START — duplicate this whole <article> block per product ==== -->
+      <article class="border border-brass/25 bg-emerald-900/50 flex flex-col"
+        x-data="{
+          burner: 'traditional',
+          qty: 100,
+          tiers: [
+            { min: 50,  max: 149, price: 42 },
+            { min: 150, max: 349, price: 36 },
+            { min: 350, max: 999999, price: 29 }
+          ],
+          get tier() { return this.tiers.find(t => this.qty >= t.min && this.qty <= t.max) },
+          get total() { return (this.tier.price * this.qty).toLocaleString('en-US') }
+        }">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="https://i.ibb.co/mVDP9yRf/image.png" alt="Stainless steel chafing dish" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-8 flex flex-col flex-1">
+          <span class="eyebrow uppercase text-brass mb-2">Buffet System</span>
+          <h3 class="font-display text-2xl mb-3">Round Roll-Top Chafing Dish</h3>
+          <p class="text-sage font-light text-sm leading-relaxed mb-6">
+            Mirror-polished stainless steel body with a hinged roll-top dome, built for high-turnover buffet lines.
+          </p>
+
+          <!-- Feature toggle -->
+          <div class="mb-6">
+            <p class="eyebrow uppercase text-sage mb-3">Heat Element</p>
+            <div class="flex border border-brass/30 rounded-full overflow-hidden text-sm">
+              <button @click="burner = 'traditional'" class="flex-1 py-2 transition-colors" :class="burner==='traditional' ? 'bg-brass text-emerald-950' : 'text-sage'">Traditional Burner</button>
+              <button @click="burner = 'electronic'" class="flex-1 py-2 transition-colors" :class="burner==='electronic' ? 'bg-brass text-emerald-950' : 'text-sage'">Electronic Element</button>
+            </div>
+            <p class="text-xs text-sage font-light mt-2" x-show="burner==='traditional'">Fuel-cell &amp; gel burner compatible — ideal for outdoor and off-grid events.</p>
+            <p class="text-xs text-sage font-light mt-2" x-show="burner==='electronic'" x-cloak>Plug-in electric element with thermostat control — ideal for indoor banquet halls.</p>
+          </div>
+
+          <!-- Pricing engine -->
+          <div class="mt-auto pt-6 border-t border-brass/20">
+            <div class="flex justify-between items-baseline mb-3">
+              <p class="eyebrow uppercase text-sage">Order Quantity</p>
+              <p class="font-display text-xl text-brass" x-text="qty + ' units'"></p>
+            </div>
+            <input type="range" min="50" max="1000" step="10" x-model.number="qty" class="brass-range w-full">
+            <div class="flex justify-between text-xs text-sage font-light mt-2 mb-5">
+              <span>50</span><span>1000+</span>
+            </div>
+            <div class="flex items-end justify-between">
+              <div>
+                <p class="eyebrow uppercase text-sage">Unit Price</p>
+                <p class="font-display text-2xl text-ivory">$<span x-text="tier.price"></span></p>
+              </div>
+              <div class="text-right">
+                <p class="eyebrow uppercase text-sage">Est. Total</p>
+                <p class="font-display text-2xl text-brass">$<span x-text="total"></span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <!-- ==== PRODUCT CARD END ==== -->
+
+      <!-- ==== PRODUCT CARD START — duplicate this whole <article> block per product ==== -->
+      <article class="border border-brass/25 bg-emerald-900/50 flex flex-col"
+        x-data="{
+          burner: 'traditional',
+          qty: 60,
+          tiers: [
+            { min: 20, max: 79,  price: 118 },
+            { min: 80, max: 199, price: 99 },
+            { min: 200, max: 999999, price: 82 }
+          ],
+          get tier() { return this.tiers.find(t => this.qty >= t.min && this.qty <= t.max) },
+          get total() { return (this.tier.price * this.qty).toLocaleString('en-US') }
+        }">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="https://i.ibb.co/4R0b3SMd/image.png" alt="Triple beverage dispenser" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-8 flex flex-col flex-1">
+          <span class="eyebrow uppercase text-brass mb-2">Buffet System</span>
+          <h3 class="font-display text-2xl mb-3">Triple Bowl Beverage Dispenser</h3>
+          <p class="text-sage font-light text-sm leading-relaxed mb-6">
+            Three-chamber acrylic dispenser on a brass-finished stand, built for juice and infused-water service at scale.
+          </p>
+
+          <div class="mb-6">
+            <p class="eyebrow uppercase text-sage mb-3">Heat Element</p>
+            <div class="flex border border-brass/30 rounded-full overflow-hidden text-sm">
+              <button @click="burner = 'traditional'" class="flex-1 py-2 transition-colors" :class="burner==='traditional' ? 'bg-brass text-emerald-950' : 'text-sage'">Standard Base</button>
+              <button @click="burner = 'electronic'" class="flex-1 py-2 transition-colors" :class="burner==='electronic' ? 'bg-brass text-emerald-950' : 'text-sage'">Illuminated Base</button>
+            </div>
+            <p class="text-xs text-sage font-light mt-2" x-show="burner==='traditional'">Solid brass-finished stand — no power required, fully portable.</p>
+            <p class="text-xs text-sage font-light mt-2" x-show="burner==='electronic'" x-cloak>LED-lit base with a rechargeable battery pack for evening events.</p>
+          </div>
+
+          <div class="mt-auto pt-6 border-t border-brass/20">
+            <div class="flex justify-between items-baseline mb-3">
+              <p class="eyebrow uppercase text-sage">Order Quantity</p>
+              <p class="font-display text-xl text-brass" x-text="qty + ' units'"></p>
+            </div>
+            <input type="range" min="20" max="400" step="5" x-model.number="qty" class="brass-range w-full">
+            <div class="flex justify-between text-xs text-sage font-light mt-2 mb-5">
+              <span>20</span><span>400+</span>
+            </div>
+            <div class="flex items-end justify-between">
+              <div>
+                <p class="eyebrow uppercase text-sage">Unit Price</p>
+                <p class="font-display text-2xl text-ivory">$<span x-text="tier.price"></span></p>
+              </div>
+              <div class="text-right">
+                <p class="eyebrow uppercase text-sage">Est. Total</p>
+                <p class="font-display text-2xl text-brass">$<span x-text="total"></span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <!-- ==== PRODUCT CARD END ==== -->
+
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- CATEGORY: RISER DISPLAY SETS -->
+    <!-- ============================================================ -->
+    <div x-show="tab === 'risers'" x-transition x-cloak class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+      <!-- ==== PRODUCT CARD START ==== -->
+      <article class="border border-brass/25 bg-emerald-900/50 flex flex-col"
+        x-data="{
+          qty: 5,
+          tiers: [
+            { min: 2, max: 9,  price: 165 },
+            { min: 10, max: 29, price: 139 },
+            { min: 30, max: 999999, price: 112 }
+          ],
+          get tier() { return this.tiers.find(t => this.qty >= t.min && this.qty <= t.max) },
+          get total() { return (this.tier.price * this.qty).toLocaleString('en-US') }
+        }">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src=" https://i.ibb.co/r2v8YxY/image.png" alt="Gold finish display risers" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-8 flex flex-col flex-1">
+          <span class="eyebrow uppercase text-brass mb-2">Riser Set</span>
+          <h3 class="font-display text-2xl mb-3">Gold PVD Display Riser Set</h3>
+          <p class="text-sage font-light text-sm leading-relaxed mb-6">
+            A graduated 3-tier riser set finished in scratch-resistant gold PVD — built for dessert tables and lavish displays.
+          </p>
+          <div class="mt-auto pt-6 border-t border-brass/20">
+            <div class="flex justify-between items-baseline mb-3">
+              <p class="eyebrow uppercase text-sage">Sets Ordered</p>
+              <p class="font-display text-xl text-brass" x-text="qty + ' sets'"></p>
+            </div>
+            <input type="range" min="2" max="60" step="1" x-model.number="qty" class="brass-range w-full">
+            <div class="flex justify-between text-xs text-sage font-light mt-2 mb-5">
+              <span>2</span><span>60+</span>
+            </div>
+            <div class="flex items-end justify-between">
+              <div>
+                <p class="eyebrow uppercase text-sage">Unit Price</p>
+                <p class="font-display text-2xl text-ivory">$<span x-text="tier.price"></span></p>
+              </div>
+              <div class="text-right">
+                <p class="eyebrow uppercase text-sage">Est. Total</p>
+                <p class="font-display text-2xl text-brass">$<span x-text="total"></span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <!-- ==== PRODUCT CARD END ==== -->
+
+      <!-- ==== PRODUCT CARD START ==== -->
+      <article class="border border-brass/25 bg-emerald-900/50 flex flex-col"
+        x-data="{
+          qty: 5,
+          tiers: [
+            { min: 2, max: 9,  price: 129 },
+            { min: 10, max: 29, price: 108 },
+            { min: 30, max: 999999, price: 89 }
+          ],
+          get tier() { return this.tiers.find(t => this.qty >= t.min && this.qty <= t.max) },
+          get total() { return (this.tier.price * this.qty).toLocaleString('en-US') }
+        }">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="https://i.ibb.co/kTHSCHw/image.png" alt="White finish display risers" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-8 flex flex-col flex-1">
+          <span class="eyebrow uppercase text-brass mb-2">Riser Set</span>
+          <h3 class="font-display text-2xl mb-3">Pearl White Display Riser Set</h3>
+          <p class="text-sage font-light text-sm leading-relaxed mb-6">
+            Powder-coated pearl white risers with brass trim edging — a softer complement to gold-heavy tablescapes.
+          </p>
+          <div class="mt-auto pt-6 border-t border-brass/20">
+            <div class="flex justify-between items-baseline mb-3">
+              <p class="eyebrow uppercase text-sage">Sets Ordered</p>
+              <p class="font-display text-xl text-brass" x-text="qty + ' sets'"></p>
+            </div>
+            <input type="range" min="2" max="60" step="1" x-model.number="qty" class="brass-range w-full">
+            <div class="flex justify-between text-xs text-sage font-light mt-2 mb-5">
+              <span>2</span><span>60+</span>
+            </div>
+            <div class="flex items-end justify-between">
+              <div>
+                <p class="eyebrow uppercase text-sage">Unit Price</p>
+                <p class="font-display text-2xl text-ivory">$<span x-text="tier.price"></span></p>
+              </div>
+              <div class="text-right">
+                <p class="eyebrow uppercase text-sage">Est. Total</p>
+                <p class="font-display text-2xl text-brass">$<span x-text="total"></span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <!-- ==== PRODUCT CARD END ==== -->
+
+      <!-- ==== PRODUCT CARD START ==== -->
+      <article class="border border-brass/25 bg-emerald-900/50 flex flex-col"
+        x-data="{
+          qty: 5,
+          tiers: [
+            { min: 2, max: 9,  price: 148 },
+            { min: 10, max: 29, price: 124 },
+            { min: 30, max: 999999, price: 99 }
+          ],
+          get tier() { return this.tiers.find(t => this.qty >= t.min && this.qty <= t.max) },
+          get total() { return (this.tier.price * this.qty).toLocaleString('en-US') }
+        }">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="https://i.ibb.co/RkhyMFGS/image.png" alt="Display stands" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-8 flex flex-col flex-1">
+          <span class="eyebrow uppercase text-brass mb-2">Riser Set</span>
+          <h3 class="font-display text-2xl mb-3">Modular Display Stands</h3>
+          <p class="text-sage font-light text-sm leading-relaxed mb-6">
+            Interlocking brass-finished stands that reconfigure across heights — built for buffet lines that change layout nightly.
+          </p>
+          <div class="mt-auto pt-6 border-t border-brass/20">
+            <div class="flex justify-between items-baseline mb-3">
+              <p class="eyebrow uppercase text-sage">Sets Ordered</p>
+              <p class="font-display text-xl text-brass" x-text="qty + ' sets'"></p>
+            </div>
+            <input type="range" min="2" max="60" step="1" x-model.number="qty" class="brass-range w-full">
+            <div class="flex justify-between text-xs text-sage font-light mt-2 mb-5">
+              <span>2</span><span>60+</span>
+            </div>
+            <div class="flex items-end justify-between">
+              <div>
+                <p class="eyebrow uppercase text-sage">Unit Price</p>
+                <p class="font-display text-2xl text-ivory">$<span x-text="tier.price"></span></p>
+              </div>
+              <div class="text-right">
+                <p class="eyebrow uppercase text-sage">Est. Total</p>
+                <p class="font-display text-2xl text-brass">$<span x-text="total"></span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <!-- ==== PRODUCT CARD END ==== -->
+
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- CATEGORY: TRAYS & BOWLS -->
+    <!-- ============================================================ -->
+    <div x-show="tab === 'serveware'" x-transition x-cloak class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+      <!-- ==== PRODUCT CARD START ==== -->
+      <article class="border border-brass/25 bg-emerald-900/50 flex flex-col"
+        x-data="{
+          qty: 100,
+          tiers: [
+            { min: 50, max: 199, price: 24 },
+            { min: 200, max: 499, price: 19 },
+            { min: 500, max: 999999, price: 15 }
+          ],
+          get tier() { return this.tiers.find(t => this.qty >= t.min && this.qty <= t.max) },
+          get total() { return (this.tier.price * this.qty).toLocaleString('en-US') }
+        }">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="https://i.ibb.co/V03L0MxT/image.png" alt="Serving trays" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-8 flex flex-col flex-1">
+          <span class="eyebrow uppercase text-brass mb-2">Serveware</span>
+          <h3 class="font-display text-2xl mb-3">Hammered Edge Serving Trays</h3>
+          <p class="text-sage font-light text-sm leading-relaxed mb-6">
+            Hand-hammered rim detailing on a brass-finished tray base — a signature texture across our serveware line.
+          </p>
+          <div class="mt-auto pt-6 border-t border-brass/20">
+            <div class="flex justify-between items-baseline mb-3">
+              <p class="eyebrow uppercase text-sage">Order Quantity</p>
+              <p class="font-display text-xl text-brass" x-text="qty + ' units'"></p>
+            </div>
+            <input type="range" min="50" max="1000" step="10" x-model.number="qty" class="brass-range w-full">
+            <div class="flex justify-between text-xs text-sage font-light mt-2 mb-5">
+              <span>50</span><span>1000+</span>
+            </div>
+            <div class="flex items-end justify-between">
+              <div>
+                <p class="eyebrow uppercase text-sage">Unit Price</p>
+                <p class="font-display text-2xl text-ivory">$<span x-text="tier.price"></span></p>
+              </div>
+              <div class="text-right">
+                <p class="eyebrow uppercase text-sage">Est. Total</p>
+                <p class="font-display text-2xl text-brass">$<span x-text="total"></span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <!-- ==== PRODUCT CARD END ==== -->
+
+      <!-- ==== PRODUCT CARD START ==== -->
+      <article class="border border-brass/25 bg-emerald-900/50 flex flex-col"
+        x-data="{
+          qty: 100,
+          tiers: [
+            { min: 50, max: 199, price: 18 },
+            { min: 200, max: 499, price: 14 },
+            { min: 500, max: 999999, price: 11 }
+          ],
+          get tier() { return this.tiers.find(t => this.qty >= t.min && this.qty <= t.max) },
+          get total() { return (this.tier.price * this.qty).toLocaleString('en-US') }
+        }">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="https://i.ibb.co/60FyZ7hm/image.png" alt="Serving bowls" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-8 flex flex-col flex-1">
+          <span class="eyebrow uppercase text-brass mb-2">Serveware</span>
+          <h3 class="font-display text-2xl mb-3">Nested Serving Bowl Set</h3>
+          <p class="text-sage font-light text-sm leading-relaxed mb-6">
+            Space-saving nested bowls in graduated sizes, finished to match riser and tray sets for a coordinated buffet line.
+          </p>
+          <div class="mt-auto pt-6 border-t border-brass/20">
+            <div class="flex justify-between items-baseline mb-3">
+              <p class="eyebrow uppercase text-sage">Order Quantity</p>
+              <p class="font-display text-xl text-brass" x-text="qty + ' units'"></p>
+            </div>
+            <input type="range" min="50" max="1000" step="10" x-model.number="qty" class="brass-range w-full">
+            <div class="flex justify-between text-xs text-sage font-light mt-2 mb-5">
+              <span>50</span><span>1000+</span>
+            </div>
+            <div class="flex items-end justify-between">
+              <div>
+                <p class="eyebrow uppercase text-sage">Unit Price</p>
+                <p class="font-display text-2xl text-ivory">$<span x-text="tier.price"></span></p>
+              </div>
+              <div class="text-right">
+                <p class="eyebrow uppercase text-sage">Est. Total</p>
+                <p class="font-display text-2xl text-brass">$<span x-text="total"></span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <!-- ==== PRODUCT CARD END ==== -->
+
+      <!-- ==== PRODUCT CARD START ==== -->
+      <article class="border border-brass/25 bg-emerald-900/50 flex flex-col"
+        x-data="{
+          qty: 50,
+          tiers: [
+            { min: 20, max: 99,  price: 46 },
+            { min: 100, max: 249, price: 38 },
+            { min: 250, max: 999999, price: 31 }
+          ],
+          get tier() { return this.tiers.find(t => this.qty >= t.min && this.qty <= t.max) },
+          get total() { return (this.tier.price * this.qty).toLocaleString('en-US') }
+        }">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="https://i.ibb.co/23MBWkB7/image.png" alt="Medusa design serving tray" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-8 flex flex-col flex-1">
+          <span class="eyebrow uppercase text-brass mb-2">Serveware</span>
+          <h3 class="font-display text-2xl mb-3">Medusa Motif Statement Tray</h3>
+          <p class="text-sage font-light text-sm leading-relaxed mb-6">
+            An embossed centrepiece tray for signature courses — a statement piece for tasting menus and VIP tables.
+          </p>
+          <div class="mt-auto pt-6 border-t border-brass/20">
+            <div class="flex justify-between items-baseline mb-3">
+              <p class="eyebrow uppercase text-sage">Order Quantity</p>
+              <p class="font-display text-xl text-brass" x-text="qty + ' units'"></p>
+            </div>
+            <input type="range" min="20" max="400" step="5" x-model.number="qty" class="brass-range w-full">
+            <div class="flex justify-between text-xs text-sage font-light mt-2 mb-5">
+              <span>20</span><span>400+</span>
+            </div>
+            <div class="flex items-end justify-between">
+              <div>
+                <p class="eyebrow uppercase text-sage">Unit Price</p>
+                <p class="font-display text-2xl text-ivory">$<span x-text="tier.price"></span></p>
+              </div>
+              <div class="text-right">
+                <p class="eyebrow uppercase text-sage">Est. Total</p>
+                <p class="font-display text-2xl text-brass">$<span x-text="total"></span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <!-- ==== PRODUCT CARD END ==== -->
+
+    </div>
+
+    <p class="text-center text-sage/70 text-xs font-light mt-16 italic">
+      Pricing shown is illustrative and adjusts by tier automatically — final quotes are confirmed by our sales team against current material rates.
+    </p>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- FINAL PAGE — CONTACT DASHBOARD -->
+<!-- ============================================================ -->
+<section id="contact" class="relative py-28 bg-emerald-950 border-t border-brass/20 overflow-hidden">
+  <div class="absolute inset-0 jali-bg opacity-30"></div>
+  <div class="relative max-w-7xl mx-auto px-6 md:px-10">
+
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <div class="flex items-center justify-center gap-4 mb-6">
+        <div class="gold-hairline w-12"></div>
+        <span class="eyebrow uppercase text-brass">Get In Touch</span>
+        <div class="gold-hairline w-12"></div>
+      </div>
+      <h2 class="font-display text-4xl md:text-5xl">Let's Talk Wholesale</h2>
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-10">
+
+      <!-- Contact details -->
+      <div class="lg:col-span-2 grid sm:grid-cols-2 gap-6">
+        <div class="border border-brass/25 p-7 bg-emerald-900/40">
+          <div class="w-10 h-10 rounded-full border border-brass flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-brass" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
+          </div>
+          <p class="eyebrow uppercase text-sage mb-2">Factory Address</p>
+          <p class="font-body text-ivory leading-relaxed">Moradabad Industrial Area,<br>Moradabad, Uttar Pradesh, India</p>
+        </div>
+
+        <div class="border border-brass/25 p-7 bg-emerald-900/40">
+          <div class="w-10 h-10 rounded-full border border-brass flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-brass" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a1.5 1.5 0 001.5-1.5v-3a1.5 1.5 0 00-1.5-1.5h-2.19a1.5 1.5 0 00-1.06.44l-1.13 1.13a12.06 12.06 0 01-5.94-5.94l1.13-1.13a1.5 1.5 0 00.44-1.06V4.5A1.5 1.5 0 008.25 3h-3a1.5 1.5 0 00-1.5 1.5v2.25z" /></svg>
+          </div>
+          <p class="eyebrow uppercase text-sage mb-2">Phone</p>
+          <p class="font-body text-ivory">+91 00000 00000</p>
+        </div>
+
+        <div class="border border-brass/25 p-7 bg-emerald-900/40">
+          <div class="w-10 h-10 rounded-full border border-brass flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-brass" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" /><path d="M12.001 2C6.478 2 2 6.478 2 12c0 1.99.582 3.845 1.584 5.402L2 22l4.716-1.55A9.945 9.945 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12.001 2z" /></svg>
+          </div>
+          <p class="eyebrow uppercase text-sage mb-2">WhatsApp</p>
+          <p class="font-body text-ivory">+91 00000 00000</p>
+        </div>
+
+        <div class="border border-brass/25 p-7 bg-emerald-900/40">
+          <div class="w-10 h-10 rounded-full border border-brass flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-brass" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" /></svg>
+          </div>
+          <p class="eyebrow uppercase text-sage mb-2">Email</p>
+          <p class="font-body text-ivory break-all">sales@alhamdhandicrafts.com</p>
+        </div>
+
+        <div class="sm:col-span-2 border border-brass/25 p-7 bg-emerald-900/40 flex items-center justify-between flex-wrap gap-4">
+          <div class="flex items-center gap-4">
+            <div class="w-10 h-10 rounded-full border border-brass flex items-center justify-center">
+              <svg class="w-5 h-5 text-brass" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5" stroke-linecap="round" stroke-linejoin="round"/><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 8.25a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" /><circle cx="17.25" cy="6.75" r="0.75" fill="currentColor" /></svg>
+            </div>
+            <div>
+              <p class="eyebrow uppercase text-sage mb-1">Instagram</p>
+              <p class="font-body text-ivory">@alhamdhandicrafts</p>
+            </div>
+          </div>
+          <a href="#" class="px-6 py-3 border border-brass text-brass rounded-full hover:bg-brass hover:text-emerald-950 transition-colors eyebrow uppercase focus-gold">Follow Us</a>
+        </div>
+      </div>
+
+      <!-- QR block -->
+      <div class="border border-brass/25 bg-emerald-900/40 p-8 flex flex-col items-center text-center justify-center">
+        <div class="gold-frame bg-ivory p-3 mb-6">
+          <span class="corner corner-tl"></span><span class="corner corner-tr"></span>
+          <span class="corner corner-bl"></span><span class="corner corner-br"></span>
+          <!-- QR code placeholder -->
+          <svg viewBox="0 0 100 100" class="w-40 h-40">
+            <rect width="100" height="100" fill="#f6f1e4"/>
+            <rect x="8" y="8" width="24" height="24" fill="#0b311e"/>
+            <rect x="14" y="14" width="12" height="12" fill="#f6f1e4"/>
+            <rect x="68" y="8" width="24" height="24" fill="#0b311e"/>
+            <rect x="74" y="14" width="12" height="12" fill="#f6f1e4"/>
+            <rect x="8" y="68" width="24" height="24" fill="#0b311e"/>
+            <rect x="14" y="74" width="12" height="12" fill="#f6f1e4"/>
+            <rect x="40" y="8" width="6" height="6" fill="#0b311e"/>
+            <rect x="52" y="8" width="6" height="6" fill="#0b311e"/>
+            <rect x="40" y="20" width="6" height="6" fill="#0b311e"/>
+            <rect x="40" y="40" width="6" height="6" fill="#0b311e"/>
+            <rect x="52" y="40" width="6" height="6" fill="#0b311e"/>
+            <rect x="64" y="40" width="6" height="6" fill="#0b311e"/>
+            <rect x="40" y="52" width="6" height="6" fill="#0b311e"/>
+            <rect x="52" y="52" width="6" height="6" fill="#0b311e"/>
+            <rect x="76" y="52" width="6" height="6" fill="#0b311e"/>
+            <rect x="40" y="64" width="6" height="6" fill="#0b311e"/>
+            <rect x="64" y="64" width="6" height="6" fill="#0b311e"/>
+            <rect x="76" y="64" width="6" height="6" fill="#0b311e"/>
+            <rect x="40" y="76" width="6" height="6" fill="#0b311e"/>
+            <rect x="52" y="76" width="6" height="6" fill="#0b311e"/>
+            <rect x="64" y="76" width="6" height="6" fill="#0b311e"/>
+            <rect x="88" y="76" width="6" height="6" fill="#0b311e"/>
+          </svg>
+        </div>
+        <p class="eyebrow uppercase text-brass mb-2">Scan to Save Contact</p>
+        <p class="text-sage font-light text-sm">Add Al-Hamd Handicrafts directly to your phone — or scan to open our wholesale catalog on WhatsApp.</p>
+      </div>
+    </div>
+
+    <!-- Rotating brass seal + footer -->
+    <div class="mt-24 flex flex-col items-center gap-8">
+      <svg viewBox="0 0 120 120" class="w-20 h-20 seal-spin">
+        <circle cx="60" cy="60" r="56" fill="none" stroke="#d4af37" stroke-width="1.5"/>
+        <circle cx="60" cy="60" r="44" fill="none" stroke="#d4af37" stroke-width="0.75"/>
+        <path id="sealCircle" fill="none" d="M60,60 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/>
+        <text font-size="9" fill="#d4af37" letter-spacing="3">
+          <textPath href="#sealCircle" startOffset="0%">MORADABAD • EST. HERITAGE • AL-HAMD HANDICRAFTS •</textPath>
+        </text>
+      </svg>
+
+      <div class="gold-hairline w-full max-w-md"></div>
+
+      <div class="text-center">
+        <img src="https://i.ibb.co/67rV9tL7/image.png" alt="Al-Hamd Handicrafts" class="h-10 mx-auto mb-4 opacity-90">
+        <p class="text-sage/70 text-xs font-light">© 2026 Al-Hamd Handicrafts, Moradabad. All rights reserved.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
